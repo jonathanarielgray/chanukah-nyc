@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chanukah NYC 2026</title>
+<meta name="description" content="Every free menorah lighting, Chanukah concert and party in NYC, night by night. By @capturedbyyonatan · @yonatangray">
+<meta property="og:title" content="Chanukah NYC 2026">
+<meta property="og:description" content="Every free menorah lighting, Chanukah concert and party in NYC, night by night. By @capturedbyyonatan · @yonatangray">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jonathanarielgray.github.io/chanukah-nyc/">
+<meta property="og:image" content="https://jonathanarielgray.github.io/chanukah-nyc/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://jonathanarielgray.github.io/chanukah-nyc/share.jpg">
+<link rel="canonical" href="https://jonathanarielgray.github.io/chanukah-nyc/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Chanukah NYC 2026">
+<meta name="twitter:description" content="Every free menorah lighting, Chanukah concert and party in NYC, night by night. By @capturedbyyonatan · @yonatangray">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@700;900&family=Rubik:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday guide for friends: warm, festive, easy to scan on a phone
+   IDEA a menorah you light night by night; each candle opens that night's plans
+   PICTURE large illustrated menorah on a Chanukah-blue night field; tapping a candle lights it
+   COLOUR Chanukah blue field, white page, flame gold accent; dark theme keeps the same night field
+   TYPE Frank Ruhl Libre for titles and times + Rubik for text
+   LAYOUT title over the menorah, night buttons under it; below, a list with large hanging times and filters */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1230);--ink:light-dark(#0d1530,#eef1ff);--mute:light-dark(#4b5578,#a9b3d6);--line:light-dark(#dfe4f3,#24305e);--panel:light-dark(#f3f6ff,#121c45);--blue:light-dark(#1d3fb0,#8fb0ff);--flame:#ffb22e;--night:#0c1a4a;--night2:#16297a}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Rubik,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--blue)}
+.wrap{max-width:1100px;margin:0 auto}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.hero{background:radial-gradient(ellipse at 50% 110%,var(--night2),var(--night) 70%);color:#fff;padding-bottom:28px}
+.hero h1{font:900 clamp(34px,5.5vw,52px)/1.05 "Frank Ruhl Libre",Georgia,serif;letter-spacing:-.02em;margin:0 0 8px;text-wrap:balance}
+.hero p{margin:0;color:#c9d4ff;max-width:60ch}
+.hero .ig{margin-top:14px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;font-size:15px}
+.hero .ig span{flex-basis:100%}
+.hero .ig a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid rgba(255,178,46,.7);color:#fff;text-decoration:none;font-weight:600}
+@media(max-width:440px){.hero .ig{gap:8px}.hero .ig a{padding:0 10px;font-size:13.5px}.hero .ig a svg{margin-right:5px!important}}
+.hero .ig a:hover,.hero .ig a:focus-visible{background:#ffb22e;color:#0c1a4a}
+.fig{position:relative;height:clamp(190px,30vw,300px);margin:18px auto 6px;max-width:760px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.cdl{cursor:pointer}
+.cdl:focus-visible rect{stroke:#fff;stroke-width:3}
+.fl{transform-box:fill-box;transform-origin:50% 100%;animation:fk 1.8s ease-in-out infinite alternate}
+@keyframes fk{from{transform:scaleY(1) skewX(0)}to{transform:scaleY(1.12) skewX(-4deg)}}
+@media(prefers-reduced-motion:reduce){.fl{animation:none}}
+.nights{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:10px}
+.nb{font:500 15px/1.2 Rubik,sans-serif;min-height:48px;padding:6px 12px;border-radius:12px;border:1px solid #3a4f9e;background:#12235e;color:#fff;cursor:pointer;text-align:center}
+.nb small{display:block;font-size:13px;color:#b8c5f5}
+.nb[aria-pressed=true]{background:var(--flame);border-color:var(--flame);color:#1a1200}
+.nb[aria-pressed=true] small{color:#3a2a00}
+.nb:focus-visible,.chip:focus-visible{outline:3px solid var(--flame);outline-offset:2px}
+.head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 20px}
+h2{font:700 clamp(26px,3.6vw,36px)/1.1 "Frank Ruhl Libre",Georgia,serif;letter-spacing:-.01em;margin:0}
+.count{color:var(--mute)}
+.search{position:relative;margin:16px 0 0;max-width:560px}
+.search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--mute);pointer-events:none}
+.search input{width:100%;box-sizing:border-box;min-height:48px;padding:0 16px 0 44px;font:400 17px Rubik,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:999px}
+.search input:focus{outline:2px solid var(--blue);outline-offset:1px}
+.search input::placeholder{color:var(--mute)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 6px}
+.chip{font:500 15px Rubik,sans-serif;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:var(--bg)}
+.list{list-style:none;padding:0;margin:8px 0 0}
+.row{display:grid;grid-template-columns:6.2em minmax(0,1fr) auto;gap:4px 18px;padding:14px 0;border-top:1px solid var(--line)}
+.t{font:700 20px/1.2 "Frank Ruhl Libre",Georgia,serif;white-space:nowrap;color:var(--blue)}
+.nm{font-weight:600;font-size:17px;text-decoration:none;color:var(--ink)}
+.nm:hover{text-decoration:underline}
+.wh{color:var(--mute);font-size:15px}
+.nt{font-size:15px}
+.tg{display:inline-block;font-size:13px;padding:1px 8px;border-radius:6px;margin-right:6px;vertical-align:1px}
+.tg.lighting{background:#e6ecff;color:#1d3fb0}.tg.concert{background:#fff0d1;color:#7a4a00}.tg.party{background:#f6e3f3;color:#7b2470}.tg.family{background:#e2f3ea;color:#1c6b3c}.tg.both{background:#fff0d1;color:#7a4a00}.tg.comedy{background:#fff0d1;color:#7a4a00}
+.pr{text-align:right;font-weight:600;white-space:nowrap}
+.pr.free{color:var(--blue)}
+.maptoggle{display:inline-flex;align-items:center;margin:6px 0 4px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--blue);background:transparent;color:var(--blue);font:600 15px Rubik,sans-serif;cursor:pointer}
+.maptoggle[aria-expanded=true]{background:var(--blue);color:var(--bg)}
+.mapbox[hidden]{display:none}
+.mapbox{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:14px;margin:14px 0 6px}
+.mapwrap{position:relative;height:clamp(320px,52vw,520px);border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#aad3df;touch-action:none}
+.osm{position:absolute;z-index:2;left:0;bottom:0;background:rgba(255,255,255,.85);color:#333;font-size:11px;padding:1px 6px;border-top-right-radius:6px}
+.osm a{color:#333}
+#map{position:absolute;inset:0;width:100%;height:100%;cursor:grab}
+#map .land{fill:#f4efe4;stroke:#c9bfa8;stroke-width:1.2;vector-effect:non-scaling-stroke}
+:root[data-theme=dark] #map .land{fill:#26324f;stroke:#3a4a70}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) #map .land{fill:#26324f;stroke:#3a4a70}}
+#map .boro{font-family:Rubik,sans-serif;font-weight:600;fill:#8a7f68;pointer-events:none}
+:root[data-theme=dark] #map .boro{fill:#7f8db5}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) #map .boro{fill:#7f8db5}}
+#map .base{filter:saturate(.55) brightness(1.03)}
+#map .pin{cursor:pointer;filter:drop-shadow(0 1px 2px rgba(0,0,0,.45))}
+#map .pin:focus{outline:none}
+#map .pin:focus-visible circle:nth-child(2){stroke:#ffb22e;stroke-width:3}
+.mapctl{position:absolute;left:10px;top:10px;display:flex;flex-direction:column;gap:6px}
+.mapctl button{width:44px;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 20px Rubik,sans-serif;cursor:pointer}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;padding:8px 2px 0;font-size:13px;color:var(--mute)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px}
+.legend i.ring{border:2px solid #1d3fb0;background:#fff;width:8px;height:8px}
+.mapinfo{border:1px solid var(--line);border-radius:12px;padding:14px;max-height:clamp(320px,52vw,520px);overflow:auto}
+.mapinfo h3{margin:0 0 2px;font-size:18px}
+.mapinfo .ev{padding:8px 0;border-top:1px solid var(--line)}
+.mapinfo .hint{margin:0;color:var(--mute)}
+@media(max-width:720px){.mapbox{grid-template-columns:minmax(0,1fr)}.mapinfo{max-height:none}}
+.also{margin:14px 0 0;padding:12px 14px;background:var(--panel);border-radius:10px;font-size:15px}
+.nh{font:700 22px/1.2 "Frank Ruhl Libre",Georgia,serif;margin:28px 0 4px}
+.empty{padding:20px 0;color:var(--mute)}
+.nightly{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:16px}
+.card{background:var(--panel);border-radius:12px;padding:16px}
+.card h3{margin:0 0 4px;font-size:17px}
+.card p{margin:0;font-size:15px;color:var(--mute)}
+.card p b{color:var(--ink);font-weight:500}
+footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+footer ul{padding-left:18px;margin:6px 0 0}
+.top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:6px}
+.copy{font:500 14px Rubik,sans-serif;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid #3a4f9e;background:transparent;color:#fff;cursor:pointer}
+@media(max-width:600px){.row{grid-template-columns:4.6em minmax(0,1fr);}.pr{grid-column:2;text-align:left}.t{font-size:17px}}
+</style>
+</head>
+<body>
+<header class="band hero">
+  <div class="wrap">
+    <div class="top"><span style="color:#c9d4ff">Dec 4–11, 2026 · all five boroughs + Long Island</span><span style="display:flex;gap:8px;flex-wrap:wrap"><button class="copy" id="music" type="button" aria-pressed="false"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true" style="vertical-align:-2px;margin-right:6px"><path id="mi" d="M3 1.5v11l9-5.5z" fill="currentColor"/></svg><span id="ml">Play Ma’oz Tzur</span></button><button class="copy" id="copy" type="button">Copy link to this night</button></span></div>
+    <h1>Chanukah in NYC, night by night</h1>
+    <p>Menorah lightings, concerts and parties for every night. Tap a candle to see that night's plans.</p>
+    <p class="ig"><span>Follow on Instagram</span><a href="https://www.instagram.com/capturedbyyonatan/"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" style="vertical-align:-3px;margin-right:6px"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></svg>@capturedbyyonatan</a> <a href="https://www.instagram.com/yonatangray/"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" style="vertical-align:-3px;margin-right:6px"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></svg>@yonatangray</a></p>
+    <div class="fig"><svg id="men" viewBox="0 0 600 300" preserveAspectRatio="xMidYMid meet" role="group" aria-label="Menorah night picker"></svg></div>
+    <div class="nights" id="nights"></div>
+  </div>
+</header>
+
+<main>
+  <section class="band" id="plans">
+    <div class="wrap">
+      <div class="head"><h2 id="ttl">Night 1</h2><span class="count" id="cnt"></span></div>
+      <div class="search" role="search"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><input type="search" id="q" placeholder="Search events, venues, performers…" aria-label="Search all events" autocomplete="off" enterkeyhint="search"></div>
+      <div class="filters" id="ftype" aria-label="Type"></div>
+      <div class="filters" id="fboro" aria-label="Borough" style="margin-top:0"></div>
+      <button type="button" class="maptoggle" id="maptoggle" aria-expanded="false" aria-controls="mapbox"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="vertical-align:-3px;margin-right:8px"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg><span id="maplabel">Show map</span></button>
+      <div class="mapbox" id="mapbox" hidden>
+        <div>
+        <div class="mapwrap" id="mapwrap"><div class="osm">© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors</div><svg id="map" role="img" aria-label="Map of the selected night's events"></svg>
+          <div class="mapctl"><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">&minus;</button><button type="button" id="zreset" aria-label="Show the whole area">&#8634;</button></div>
+        </div>
+          <div class="legend"><span><i style="background:#1d3fb0"></i>Lighting</span><span><i style="background:#e8890c"></i>Concert</span><span><i style="background:#9b2c8f"></i>Party</span><span><i class="ring"></i>Lit nightly, time not posted</span></div>
+        </div>
+        <div class="mapinfo" id="mapinfo"><p class="hint">Tap a pin to see what's there.</p></div>
+      </div>
+      <div id="out"></div>
+    </div>
+  </section>
+
+  <section class="band" style="background:var(--panel)">
+    <div class="wrap">
+      <h2>Menorahs lit every night</h2>
+      <div class="nightly">
+        <div class="card"><h3><a href="https://www.centralpark.com/events/lighting-of-the-worlds-largest-menorah/">World's Largest Menorah</a></h3><p><b>Fifth Ave & 59th St, Manhattan.</b> 36 feet tall. Sat Dec 5 at 8:30 pm. Other 2026 times not yet posted; in past years about 5:30 pm Sun–Thu and 3:45 pm Fri.</p></div>
+        <div class="card"><h3><a href="https://www.prospectpark.org/event/grand-army-plaza-menorah-lighting-3/2026-12-09/">Brooklyn's Largest Menorah</a></h3><p><b>Grand Army Plaza, Brooklyn.</b> Fri 3:30 pm · Sat 7:15 pm · Sun NOAM concert 4 pm, lighting 5 pm · Mon–Thu 6 pm · last Fri 3:30 pm. Live music and latkes nightly.</p></div>
+        <div class="card"><h3><a href="https://brooklynmenorah.org">Official Brooklyn Menorah</a></h3><p><b>Brooklyn Borough Hall.</b> Fridays 2 pm · Sat 6 pm · Sun–Thu 5 pm. Concert Tue Dec 8 at 5:15 pm.</p></div>
+        <div class="card"><h3><a href="https://roamrecs.com/guide/best-menorah-lightings-nyc">Bryant Park Menorah</a></h3><p><b>By the Bryant statue, Manhattan.</b> Sat Dec 5 at 8 pm; other times not yet posted.</p></div>
+        <div class="card"><h3><a href="https://www.chabadbronx.org/templates/articlecco_cdo/aid/7148104/jewish/Giant-Menorah-Lighting.htm">Bell Monument Menorah</a></h3><p><b>W 239th St & Riverdale Ave, Bronx.</b> Fri Dec 4 kickoff at 3 pm with music and latkes · Sun Dec 6 at 4 pm · lit daily, other times not yet posted.</p></div>
+        <div class="card"><h3><a href="https://www.explorewtc.com/content/wtc/en/local/things-to-do/events/menorah-lighting.html">World Trade Center Menorah</a></h3><p><b>Inside the Oculus, 50 Church St.</b> On display Dec 4–14 and lit each night. Public ceremony Thu Dec 10 at 5 pm.</p></div>
+      </div>
+    </div>
+  </section>
+  <section class="band" id="tish">
+    <div class="wrap">
+      <h2>Chanukah tish in Brooklyn</h2>
+      <p style="max-width:70ch">Chassidic courts in Boro Park and Williamsburg hold a public hadlakah (menorah lighting), often followed by a tish. Exact times aren't published ahead: courts post them each afternoon on WhatsApp hotlines, flyers and <a href="https://boropark24.com">BoroPark24</a>. These details come from a Google search summary on Dec 3 and haven't been confirmed with the courts.</p>
+      <div class="nightly" id="tishcards"></div>
+      <div class="also" style="margin-top:16px">
+        <p style="margin:0 0 6px"><b>Best nights:</b> Motzei Shabbos (Sat Dec 5) and Sun–Thu (Dec 6–10). On both Fridays Rebbes light just before Shabbos (4:10 pm in Brooklyn), with no public tish until the Friday night seudah, around 10–11 pm.</p>
+        <p style="margin:0 0 6px"><b>Times:</b> check BoroPark24 or local WhatsApp updates after 5 pm each day.</p>
+        <p style="margin:0"><b>Visiting:</b> dress modestly (men in dark suit and white shirt with a head covering; women in modest skirts and sleeves, in the women's balcony where there is one). Stand at the back or in guest areas, keep phones away, and no photos or video inside.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <p style="margin:0 0 12px">Put together by Yonatan. Follow on Instagram: <a href="https://www.instagram.com/capturedbyyonatan/">@capturedbyyonatan</a> · <a href="https://www.instagram.com/yonatangray/">@yonatangray</a></p>
+    <p style="margin:0">Listings checked December 3, 2026. "Not listed" means the organizer hasn't published that detail; resale prices are the lowest seen that day. Times change, so check each organizer's page before you go. RSVP means the organizer asks you to register.</p>
+    <p style="margin:12px 0 0">Sources:</p>
+    <ul>
+      <li><a href="https://roamrecs.com/guide/best-menorah-lightings-nyc">Roam Recs: NYC menorah lightings 2026</a></li>
+      <li><a href="https://www.prospectpark.org/event/grand-army-plaza-menorah-lighting-3/2026-12-09/">Prospect Park Alliance</a> · <a href="https://brooklynmenorah.org">brooklynmenorah.org</a> · <a href="https://www.nycgovparks.org/events/holidays">NYC Parks</a></li>
+      <li><a href="https://www.gensa.family/new-york-city/news/chanukah-events-for-brooklyn-families-2026">Gensa: Brooklyn Chanukah events</a> · <a href="https://thebostonreport.com/2026/11/23/hanukkah-2026-new-york-city-menorah-lightings-events">The Boston Report</a></li>
+      <li><a href="https://jewishsocial.nyc/hanukkah/">Jewish Social NYC</a> · <a href="https://www.queenschanukah.com/">Queens Chanukah</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script>
+{
+const R='https://roamrecs.com/guide/best-menorah-lightings-nyc',PP='https://www.prospectpark.org/event/grand-army-plaza-menorah-lighting-3/2026-12-09/',G='https://www.gensa.family/new-york-city/news/chanukah-events-for-brooklyn-families-2026',BR='https://thebostonreport.com/2026/11/23/hanukkah-2026-new-york-city-menorah-lightings-events',J='https://jewishsocial.nyc/event/',BH='https://brooklynmenorah.org';
+const NIGHTS=[
+ {k:0,b:'Thu Dec 3',s:'Night before',t:'Thursday, December 3'},
+ {k:1,b:'Night 1',s:'Fri Dec 4',t:'Night 1 · Friday, December 4'},
+ {k:2,b:'Night 2',s:'Sat Dec 5',t:'Night 2 · Saturday, December 5'},
+ {k:3,b:'Night 3',s:'Sun Dec 6',t:'Night 3 · Sunday, December 6'},
+ {k:4,b:'Night 4',s:'Mon Dec 7',t:'Night 4 · Monday, December 7'},
+ {k:5,b:'Night 5',s:'Tue Dec 8',t:'Night 5 · Tuesday, December 8'},
+ {k:6,b:'Night 6',s:'Wed Dec 9',t:'Night 6 · Wednesday, December 9'},
+ {k:7,b:'Night 7',s:'Thu Dec 10',t:'Night 7 · Thursday, December 10'},
+ {k:8,b:'Night 8',s:'Fri Dec 11',t:'Night 8 · Friday, December 11'},
+ {k:9,b:'After',s:'Dec 12–13',t:'After Chanukah · December 12–13'}];
+// [night, minutes, time, name, url, where, borough, type, price, note]
+const E=[
+[0, 1170, "7:30 pm", "EPIC Annual Chanukah Party", "https://jewishsocial.nyc/event/epic-annual-chanukah-party/", "Kii", "", "party", "$37", "DJ · 32 and under", null],
+[1, 840, "2 pm", "Official Brooklyn Menorah", "https://brooklynmenorah.org", "Brooklyn Borough Hall, 209 Joralemon St", "Brooklyn", "lighting", "Free", "30-foot menorah", [40.6928, -73.9903]],
+[1, 900, "3 pm", "Bell Monument Menorah: first-night party", "https://www.chabadbronx.org/templates/articlecco_cdo/aid/7148104/jewish/Giant-Menorah-Lighting.htm", "W 239th St & Riverdale Ave, Riverdale", "Bronx", "lighting", "Free", "Live music, latkes, doughnuts", [40.8892, -73.9084]],
+[1, 930, "3:30 pm", "Brooklyn's Largest Menorah", "https://www.prospectpark.org/event/grand-army-plaza-menorah-lighting-3/2026-12-09/", "Grand Army Plaza, Flatbush Ave", "Brooklyn", "lighting", "Free", "Live music, hot latkes, gifts for kids", [40.674, -73.9701]],
+[1, 930, "3:30 pm", "Cedarhurst Menorah Lighting: Night 1", "https://www.cedarhurst.gov/cedarhurst-winter-festivities/", "Andrew J. Parise Park, 257 Cedarhurst Ave, Cedarhurst", "Long Island", "lighting", "Free", "Five Towns · Chabad Five Towns' nightly lighting · led by Dr. Barry Habib (early, before Shabbat)", [40.6236, -73.729]],
+[1, 1080, "6 pm", "Shabbat Chanukah Social", "http://ChabadFidi.com/Shabbatchanukah", "Chabad of FiDi, 10 Cliff St", "Manhattan", "party", "Not listed", "Shabbat dinner · 20s & 30s · until 9 pm", [40.708, -74.0055]],
+[1, 1080, "6 pm", "Merrick Chamber Menorah & Tree Lighting", "https://hempsteadny.gov/DocumentCenter/View/9065/December-2026-Calendar-of-Events-PDF", "Merrick Gazebo, Merrick Ave & Broadcast Plaza", "Long Island", "lighting", "Free", "Merrick Chamber of Commerce · Town of Hempstead lists Fri Dec 4 at 6 pm; New York Family lists Sun Dec 6 at 5 pm, so confirm (516-771-1171)", [40.6634, -73.5512]],
+[1, 1095, "6:15 pm", "Village of Lynbrook Menorah Lighting", "https://hempsteadny.gov/DocumentCenter/View/9065/December-2026-Calendar-of-Events-PDF", "Lynbrook (spot not listed)", "Long Island", "lighting", "Free", "Village of Lynbrook · on the Town of Hempstead's December calendar", null],
+[2, 1080, "6 pm", "Official Brooklyn Menorah", "https://brooklynmenorah.org", "Brooklyn Borough Hall, 209 Joralemon St", "Brooklyn", "lighting", "Free", "30-foot menorah", [40.6928, -73.9903]],
+[2, 1080, "6 pm", "Cedarhurst Menorah Lighting: Musical Havdalah", "https://www.cedarhurst.gov/cedarhurst-winter-festivities/", "Andrew J. Parise Park, 257 Cedarhurst Ave, Cedarhurst", "Long Island", "both", "Free", "Five Towns · Chabad Five Towns · musical Havdalah with Rabbi Yussie Zakutinsky", [40.6236, -73.729]],
+[2, 1081, "6 pm", "Hewlett Grand Menorah Lighting", "https://www.jewishhewlett.com/", "Hewlett (Chabad of Hewlett; exact spot on their page)", "Long Island", "lighting", "Free", "Five Towns · Chabad of Hewlett · pin is approximate (last year: Piermont Ave & Broadway)", [40.6431, -73.6957], 1],
+[2, 1140, "7 pm", "Green Acres Chanukah Concert", "https://www.shopgreenacres.com/Events/Details/574457", "Green Acres Mall, Center Court (by Primark & Uniqlo), Valley Stream", "Long Island", "concert", "Free", "Aryeh Kunstler live · emcee Gabriel Boxer (the Kosher Guru) · free kosher jelly donuts from Geffen Gourmet while they last · until 9 pm", [40.6627, -73.7232]],
+[2, 1155, "7:15 pm", "Brooklyn's Largest Menorah", "https://www.prospectpark.org/event/grand-army-plaza-menorah-lighting-3/2026-12-09/", "Grand Army Plaza, Flatbush Ave", "Brooklyn", "lighting", "Free", "Live music, hot latkes, gifts for kids", [40.674, -73.9701]],
+[2, 1200, "8 pm", "Bryant Park Menorah", "https://roamrecs.com/guide/best-menorah-lightings-nyc", "Bryant Park, by the Bryant statue", "Manhattan", "lighting", "Free", "", [40.7535, -73.983]],
+[2, 1230, "8:30 pm", "World's Largest Menorah", "https://www.centralpark.com/events/lighting-of-the-worlds-largest-menorah/", "Fifth Ave & 59th St", "Manhattan", "lighting", "Free", "36 feet tall", [40.7647, -73.9731]],
+[2, 1231, "8:30 pm", "CYP VIP Experience at the World's Largest Menorah", "https://jewishsocial.nyc/event/cyp-vip-experience-worlds-largest-menorah-lighting/", "Fifth Ave & 59th St", "Manhattan", "party", "$18", "20s & 30s", [40.7647, -73.9731]],
+[2, 1232, "8:30 pm", "The Next Step Young Leadership Gala", "https://givebutter.com/yl-gala-l3sxh5/arkadiykantor1", "Capitale (address sent to guests)", "Manhattan", "party", "$360–$500", "General $360 · VIP $500 · Bronze Sponsor $1,800 (4 tickets + logo) · code JSCNYC saves $50 · 20s–40s", [40.7188, -73.9949]],
+[2, 1290, "9:30 pm", "Yee-Hanukkah", "https://partiful.com/e/0dxERvnUmmg1s76qE26P?c=zzZ9igR1", "Private venue (address sent to guests)", "", "party", "$18", "Menorah lighting at 11 pm · 20s & 30s", null],
+[2, 1350, "10:30 pm", "Hannukah Lit @ Sony Hall", "https://posh.vip/f/eda6a?t=jsc-web", "Sony Hall at the Paramount Hotel, 235 W 46th St", "Manhattan", "party", "$40.59", "Tribe Club · DJs Yonni, Blu & Gorj · 10:30 pm–4 am (flyer says doors 11) · 21+ · GA $40.59 incl. fees, approval required · tables & bottle service available", [40.7596, -73.9871]],
+[3, 600, "10 am", "Chanukah Jam 2026", "https://jewishsocial.nyc/event/chanukah-jam-2026/", "Arlo Williamsburg, 96 Wythe Ave", "Brooklyn", "concert", "$36–45 / family", "Family songs and stories", [40.7217, -73.9589]],
+[3, 660, "11 am", "Hanukkah Carnival, Kings Bay Y", "https://www.gensa.family/new-york-city/news/chanukah-events-for-brooklyn-families-2026", "3495 Nostrand Ave, Sheepshead Bay", "Brooklyn", "family", "Free", "Until 2 pm · RSVP", [40.5989, -73.9412]],
+[3, 661, "11 am", "Hanukkah Family Day", "https://thebostonreport.com/2026/11/23/hanukkah-2026-new-york-city-menorah-lightings-events", "The Jewish Museum, 1109 Fifth Ave", "Manhattan", "concert", "$24", "Joanie Leeds at 11:30 and 1:30 · free for 18 and under", [40.7853, -73.9574]],
+[3, 900, "3 pm", "Hanukkah Concert 2026", "https://yivo.org/HanukkahConcert2026", "Center for Jewish History, 15 W 16th St", "Manhattan", "concert", "$18", "Paul Shapiro's Ribs & Brisket Band", [40.7381, -73.9937]],
+[3, 901, "3 pm", "Festival of Lights: Chanukah", "https://www.nycgovparks.org/events/holidays", "Salt Marsh Nature Center, 3301 Ave U", "Brooklyn", "family", "Free", "Story, crafts, sing-alongs · until 4:30", [40.604, -73.9306]],
+[3, 902, "3 pm", "Chanukah at the Seaport", "https://jewishsocial.nyc/event/chanukah-at-the-seaport-community-balloon-bash/", "Pier 17, 89 South St", "Manhattan", "lighting", "Free", "18-foot balloon menorah · until 5 · RSVP", [40.7056, -74.0015]],
+[3, 960, "4 pm", "Brooklyn's Largest Menorah: NOAM live in concert", "https://www.prospectpark.org/event/grand-army-plaza-menorah-lighting-3/2026-12-09/", "Grand Army Plaza, Flatbush Ave", "Brooklyn", "both", "Free", "Concert 4 pm, lighting 5 pm", [40.674, -73.9701]],
+[3, 960, "4 pm", "Holiday Tree & Menorah Lighting at Caumsett", "https://www.proofpositivenetwork.org/p/3rd-annual-holiday-tree-menorah-lighting-at-caumsett", "Caumsett State Historic Park Preserve, 25 Lloyd Harbor Rd, Huntington", "Long Island", "lighting", "$20 per child", "Caumsett Foundation · choir carols, festive drinks & a special guest · 4–6 pm · $22.37 per child with fees", [40.9227, -73.4717]],
+[3, 961, "4 pm", "Light Up Staten Island", "https://roamrecs.com/guide/best-menorah-lightings-nyc", "Staten Island Mall, Center Court", "Staten Island", "lighting", "Free", "Indoors", [40.5818, -74.1659]],
+[3, 962, "4 pm", "Abingdon Square Menorah", "https://roamrecs.com/guide/best-menorah-lightings-nyc", "Hudson St, West Village", "Manhattan", "lighting", "Free", "10-foot menorah · register", [40.7373, -74.0054]],
+[3, 963, "4 pm", "Bell Monument Menorah", "https://www.chabadbronx.org/templates/articlecco_cdo/aid/7148104/jewish/Giant-Menorah-Lighting.htm", "W 239th St & Riverdale Ave, Riverdale", "Bronx", "lighting", "Free", "Chabad of Riverdale", [40.8892, -73.9084]],
+[3, 964, "4 pm", "Bright Lights Big Menorah", "https://thebostonreport.com/2026/11/23/hanukkah-2026-new-york-city-menorah-lightings-events", "Sutton Place Park, E 57th St", "Manhattan", "lighting", "Free", "Heated tent, latkes · RSVP", [40.7567, -73.9602]],
+[3, 1020, "5 pm", "Official Brooklyn Menorah", "https://brooklynmenorah.org", "Brooklyn Borough Hall, 209 Joralemon St", "Brooklyn", "lighting", "Free", "30-foot menorah", [40.6928, -73.9903]],
+[3, 1020, "5 pm", "Cedarhurst Menorah Lighting: Car Menorah Parade", "https://www.cedarhurst.gov/cedarhurst-winter-festivities/", "Andrew J. Parise Park, 257 Cedarhurst Ave, Cedarhurst", "Long Island", "lighting", "Free", "Five Towns · Chabad Five Towns · car menorah parade hosted by the Glaubach family", [40.6236, -73.729]],
+[3, 1035, "5:15 pm", "Stuyvesant Square Menorah", "https://roamrecs.com/guide/best-menorah-lightings-nyc", "Rutherford Pl", "Manhattan", "lighting", "Free", "", [40.7339, -73.9841]],
+[3, 1080, "6 pm", "Times Square Menorah", "https://roamrecs.com/guide/best-menorah-lightings-nyc", "W 44th St & Broadway", "Manhattan", "lighting", "Free", "", [40.7577, -73.9857]],
+[3, 1080, "6 pm", "Massapequa Public Menorah Lighting", "https://www.newyorkfamily.com/family-friendly-hanukkah-events-long-island/", "Massapequa Village Square, 37 Hicksville Rd", "Long Island", "lighting", "Free", "Music, doughnuts, dreidels and more", [40.6806, -73.4743]],
+[3, 1081, "6 pm", "Chabad of Oceanside Unity Menorah Lighting", "https://hempsteadny.gov/DocumentCenter/View/9065/December-2026-Calendar-of-Events-PDF", "Schoolhouse Green, Foxhurst Rd, Oceanside", "Long Island", "lighting", "Free", "Chabad of Oceanside · listed 6–10 pm · 516-764-7385", [40.6386, -73.6409]],
+[3, 1082, "6 pm", "Light Up NYC", "https://jewishsocial.nyc/event/light-up-nyc-menorah-lighting-chanukah-party/", "Somewhere Nowhere", "Manhattan", "party", "$75", "Chabad YP UWS · 20s & 30s", [40.7443, -73.9927]],
+[3, 1110, "6:30 pm", "Great Neck Grand Menorah Lighting & Noam Buskila live", "https://www.facebook.com/ChabadofGreatNeck/posts/1593279789499198/", "Firefighters Park, Grace Ave, Great Neck", "Long Island", "both", "Free", "Lighting 7:15, Noam 7:30 per flyer; a Nov 30 post says 5:15 and 7 pm, so confirm · donuts, hot chocolate", [40.7894, -73.7259]],
+[3, 1140, "7 pm", "L'Dor V'Dor: A Chanukah Evening of Stars (Folksbiene gala concert)", "https://tickets.nyu.edu/eveningofstars/19567", "NYU Skirball Center, 566 LaGuardia Pl", "Manhattan", "concert", "$62–$188", "National Yiddish Theatre Folksbiene, open to the public for the first time · Steven Skybell with Jackie Hoffman, Eleanor Reissa, Rachel Zatcoff, the Pirates of Penzance in Yiddish cast & a children's choir · 9-piece orchestra led by Zalmen Mlotek · balcony $62, parterre $83, orchestra $188", [40.7298, -73.9977]],
+[3, 1140, "7 pm", "Doughnuts Go Global: A Chanukah Tasting Adventure", "https://ops1.operations.daxko.com/Online/5384/ProgramsV2/Events.mvc/offering?guid=ac290404-cb55-11f1-99ea-0050569243a3", "Marlene Meyerson JCC Manhattan, 334 Amsterdam Ave", "Manhattan", "party", "$20", "Live donut demos & tastings with chefs Caroline Schiff and Fany Gerson, hosted by Ali Rosen · 7–8:30 pm · the JCC's 20s & 30s page lists a cocktail hour from 6 · ticket sales close 6 pm Dec 6", [40.7811, -73.9802]],
+[3, 1200, "8 pm", "Jeryko Chanukah Show", "https://www.axs.com/events/1680067/jeryko-tickets?skin=racket", "Racket, 431 W 16th St", "Manhattan", "concert", "$45", "With Laivy Miller · doors 7 pm · 18+", [40.7431, -74.0057]],
+[3, 1201, "8 pm", "Living Room Concert with Howie Danao", "https://www.tickettailor.com/events/therapywalks/2534393", "Private home, Upper West Side (address sent to guests)", "Manhattan", "concert", "$54–65", "Song & storytelling workshop with The Zion Inn · candle lighting · until 10 pm · 18+", [40.787, -73.9754], 1],
+[4, 1020, "5 pm", "Official Brooklyn Menorah", "https://brooklynmenorah.org", "Brooklyn Borough Hall, 209 Joralemon St", "Brooklyn", "lighting", "Free", "30-foot menorah", [40.6928, -73.9903]],
+[4, 1020, "5 pm", "Huntington Menorah Lighting", "https://www.newyorkfamily.com/family-friendly-hanukkah-events-long-island/", "12 Wall St, Huntington", "Long Island", "lighting", "Free", "Chabad of Huntington Village · musician Toby Tobias, Keith Leaf fire show, balloons, gelt & donuts · 5–6 pm", [40.8718, -73.4271]],
+[4, 1080, "6 pm", "Brooklyn's Largest Menorah", "https://www.prospectpark.org/event/grand-army-plaza-menorah-lighting-3/2026-12-09/", "Grand Army Plaza, Flatbush Ave", "Brooklyn", "lighting", "Free", "Live music, hot latkes, gifts for kids", [40.674, -73.9701]],
+[4, 1080, "6 pm", "Cedarhurst Menorah Lighting: Gelt Drop", "https://www.cedarhurst.gov/cedarhurst-winter-festivities/", "Andrew J. Parise Park, 257 Cedarhurst Ave, Cedarhurst", "Long Island", "lighting", "Free", "Five Towns · Chabad Five Towns · gelt drop with Joey Greenstein", [40.6236, -73.729]],
+[4, 1081, "6 pm", "Fire & Ice", "https://roamrecs.com/guide/best-menorah-lightings-nyc", "Chabad of Midtown, 509 Fifth Ave", "Manhattan", "lighting", "Free", "Ice menorah carved from 5:30 · RSVP", [40.7537, -73.9805]],
+[4, 1081, "6 pm", "Long Beach Grand Menorah Lighting", "https://www.longbeachny.gov/menorah", "Kennedy Plaza, in front of City Hall, Long Beach", "Long Island", "lighting", "Free", "Long Island's largest menorah · Beaches Jewish Community (11 local organizations) · Great Chocolate Gelt Drop, latkes, jelly donuts, music", [40.5886, -73.6582]],
+[4, 1082, "6 pm", "Chanukah Experience, Merrick", "https://www.chabadjewishlife.org/light", "Merrick LIRR Station, Merrick Ave & Sunrise Hwy", "Long Island", "lighting", "Free", "Chabad Center for Jewish Life (Merrick-Bellmore-Wantagh) · register online", [40.6633, -73.552]],
+[4, 1110, "6:30 pm", "Queens Chanukah Celebration", "https://www.queenschanukah.com/", "Cunningham Park, 196-10 Union Tpke", "Queens", "both", "Free", "Itzik Dadya live, fireworks, free parking", [40.7291, -73.7742]],
+[4, 1140, "7 pm", "Bright Lights: A New York Hanukkah Celebration", "https://jewishsocial.nyc/event/bright-lights-a-new-york-hanukkah-celebration/", "Gospel", "", "party", "$126", "Met Council · 20s–45", [40.724, -73.996]],
+[4, 1141, "7 pm", "Chanukah Casino Night for Singles", "https://jewishsocial.nyc/event/the-great-chanukah-casino-night-for-singles/", "230 Fifth Rooftop Bar", "Manhattan", "party", "$40.25", "Singles, 20s & 30s", [40.7441, -73.9888]],
+[4, 1142, "7 pm", "Gelt on the Green", "https://belevechad.nyc/events/gelt-on-the-green/", "Five Iron Golf, 1681 Third Ave", "Manhattan", "party", "$90–$110", "Belev Echad fundraiser · 7–9 pm · open bar, light bites & menorah lighting · early bird $90 (limited), standard $110 · ages 21–39 · no refunds within 72 hours", [40.7839, -73.9499]],
+[4, 1143, "7 pm", "Zusha at the YIWS Chanukah Party", "https://www.yiws.org/chanukah-party-zusha-120726.html", "The Fencing Room, 210 W 91st St", "Manhattan", "concert", "$65–$300", "Young Israel of the West Side · standing $65 members / $80 non-members · seats $100 / $120 · VIP front row $300", [40.7912, -73.9745]],
+[5, 1020, "5 pm", "Washington Square Menorah", "https://www.nycgovparks.org/events/2026/12/08/menorah-lighting", "Garibaldi Plaza, Washington Square Park", "Manhattan", "lighting", "Free", "Chabad House Bowery", [40.7309, -73.9973]],
+[5, 1020, "5 pm", "Hewlett Chanukah on Ice", "https://www.jewishhewlett.com/", "Grant Park, Hewlett", "Long Island", "party", "Register", "Five Towns · Chabad of Hewlett · 5–7 pm · registration required", [40.6487, -73.6862]],
+[5, 1021, "5 pm", "Borough Hall concert: Ezzi, Yankeloo, Boruch Sholom", "https://brooklynmenorah.org", "Brooklyn Borough Hall, 209 Joralemon St", "Brooklyn", "both", "Free", "Lighting 5 pm, concert 5:15", [40.6928, -73.9903]],
+[5, 1050, "5:30 pm", "Richard Tucker Square Menorah", "https://roamrecs.com/guide/best-menorah-lightings-nyc", "Columbus Ave & W 66th St", "Manhattan", "both", "Free", "Lighting with opera arias", [40.7735, -73.9819]],
+[5, 1080, "6 pm", "Brooklyn's Largest Menorah", "https://www.prospectpark.org/event/grand-army-plaza-menorah-lighting-3/2026-12-09/", "Grand Army Plaza, Flatbush Ave", "Brooklyn", "lighting", "Free", "Live music, hot latkes, gifts for kids", [40.674, -73.9701]],
+[5, 1080, "6 pm", "Cedarhurst Menorah Lighting: LED Glowbot Night", "https://www.cedarhurst.gov/cedarhurst-winter-festivities/", "Andrew J. Parise Park, 257 Cedarhurst Ave, Cedarhurst", "Long Island", "lighting", "Free", "Five Towns · Chabad Five Towns · LED Glowbot with Ben Maidenbaum", [40.6236, -73.729]],
+[5, 1081, "6 pm", "Fire on Ice: Giant Ice Menorah", "https://jewishsocial.nyc/event/fire-on-ice-giant-ice-menorah-carving/", "Wyckoff-Bennett Homestead, 1669 E 22nd St", "Brooklyn", "lighting", "Free", "Carved live · latkes", [40.6109, -73.9514]],
+[5, 1082, "6 pm", "Doreinu 30s and 40s Chanukah Party", "https://jewishsocial.nyc/event/doreinu-30s-and-40s-chanukah-party/", "Temple Emanu-El", "Manhattan", "party", "$36", "30s & 40s", [40.768, -73.9698]],
+[5, 1083, "6 pm", "EDGE L'Chaim: Mingling & Lights", "https://iac360.org/iac-events/edgelightsny/", "Times Square / Midtown (venue sent to guests)", "Manhattan", "party", "$12.51", "IAC EDGE young professionals · 6–8 pm · $12.51 incl. fees · ticket sales end Dec 8", [40.758, -73.9855], 1],
+[5, 1140, "7 pm", "Chanukah on Ice", "https://thebostonreport.com/2026/11/23/hanukkah-2026-new-york-city-menorah-lightings-events", "Wollman Rink, Central Park", "Manhattan", "party", "$40–45", "Skating party, live music, ice menorah · all ages", [40.7678, -73.9745]],
+[5, 1141, "7 pm", "UJA Young Leaders Hanukkah Party", "https://www.ujafedny.org/event/view/young-leaders-hanukkah-party", "Versa Rooftop, 218 W 35th St", "Manhattan", "party", "$54", "Until 10 pm · 20s & 30s", [40.7517, -73.9907]],
+[5, 1142, "7 pm", "Chanukah on Tap", "https://jewishsocial.nyc/event/chanukah-on-tap-20s-30s-uws-hanukkah-celebration/", "The Gin Mill, Upper West Side", "Manhattan", "party", "$36", "B'nai Jeshurun · 20s & 30s", [40.7848, -73.9775]],
+[5, 1200, "8 pm", "Niv Klil HaHoresh: 5th Night of Chanukah Celebration", "https://www.viewcy.com/event/niv_klil_hahoresh__5", "Congregation Kol Israel, 603 St Johns Pl", "Brooklyn", "concert", "$38.53–$58.32", "Israeli flutist · The Sacred Music Project · until 11 pm · early bird $38.53, general $46.86, at the door $58.32 (incl. fees) · no refunds", [40.6727, -73.9582]],
+[6, 960, "4 pm", "Chanukah at the NYSE: Nissim Black live", "https://www.chabadfidi.com/templates/articlecco_cdo/aid/5714735/jewish/The-NYSE.htm", "New York Stock Exchange, 18 Broad St", "Manhattan", "both", "Free", "Chabad of FiDi · menorah lighting in front of the exchange · rapper Nissim Black · sufganiyot & treats · 4–5 pm · street concert open to all; register on this page for limited VIP viewing spots", [40.7069, -74.0113]],
+[6, 1020, "5 pm", "Official Brooklyn Menorah", "https://brooklynmenorah.org", "Brooklyn Borough Hall, 209 Joralemon St", "Brooklyn", "lighting", "Free", "30-foot menorah", [40.6928, -73.9903]],
+[6, 1020, "5 pm", "Cedarhurst Menorah Lighting + Chanukah concert", "https://www.cedarhurst.gov/cedarhurst-winter-festivities/", "Andrew J. Parise Park, Cedarhurst; concert at North Woodmere Park", "Long Island", "both", "Free", "Five Towns · Chabad Five Towns · special lighting ceremony, then a Chanukah concert at North Woodmere Park", [40.6236, -73.729]],
+[6, 1021, "5 pm", "Hudson Yards Menorah", "https://roamrecs.com/guide/best-menorah-lightings-nyc", "Public Square & Gardens, 560 W 33rd St", "Manhattan", "lighting", "Free", "", [40.7539, -74.0034]],
+[6, 1050, "5:30 pm", "Chanukah in Carroll Park", "https://www.gensa.family/new-york-city/news/chanukah-events-for-brooklyn-families-2026", "Carroll Park, President St", "Brooklyn", "both", "Free", "Live music, fire show · RSVP", [40.6811, -73.9954]],
+[6, 1051, "5:30 pm", "Chanukah on the Park", "https://roamrecs.com/guide/best-menorah-lightings-nyc", "Yellowstone Park, Forest Hills", "Queens", "lighting", "Free", "18-foot menorah · RSVP", [40.7263, -73.8476]],
+[6, 1080, "6 pm", "Brooklyn's Largest Menorah", "https://www.prospectpark.org/event/grand-army-plaza-menorah-lighting-3/2026-12-09/", "Grand Army Plaza, Flatbush Ave", "Brooklyn", "lighting", "Free", "Live music, hot latkes, gifts for kids", [40.674, -73.9701]],
+[6, 1080, "6 pm", "Bellmore Menorah Lighting", "https://hempsteadny.gov/DocumentCenter/View/9065/December-2026-Calendar-of-Events-PDF", "Veterans Memorial, Bedford & Pettit Aves, Bellmore", "Long Island", "lighting", "Free", "Chamber of Commerce of the Bellmores · 516-679-1875", [40.6687, -73.5269]],
+[6, 1081, "6 pm", "Gantry Plaza Menorah", "https://roamrecs.com/guide/best-menorah-lightings-nyc", "Gantry Plaza State Park, Long Island City", "Queens", "lighting", "Free", "Skyline views", [40.7421, -73.9605]],
+[6, 1140, "7 pm", "Nice Jewish Chanukah 2026", "https://nicejewishrunners.org/products/nice-jewish-chanukah-2026", "Park East Synagogue, Upper East Side", "Manhattan", "party", "$36–72", "Nice Jewish Runners with CYP UES · open bar, Chanukah bites, music · listed as sold out", [40.7669, -73.9629]],
+[6, 1170, "7:30 pm", "Elon Gold's Hanukkah Tour 2026", "https://www.ticketmaster.com/elon-golds-hanukkah-tour-2026-new-york-new-york-12-09-2026/event/3B006555D202882E", "Beacon Theatre, 2124 Broadway", "Manhattan", "comedy", "Ticketmaster", "Stand-up comedy · first of two Beacon nights · tickets on Ticketmaster", [40.7805, -73.9812]],
+[6, 1200, "8 pm", "One Light, Many Flames: Elie Wiesel Foundation concert", "https://www.ticketmaster.com/elie-wiesel-foundation-one-light-many-new-york-new-york-12-09-2026/event/03006563A6791BB0", "The Town Hall, 123 W 43rd St", "Manhattan", "concert", "$207.40–$394.30", "Idan Raichel Project, Ravid Kahalani, Eden Golan, Yuval Raphael, with Shaggy and Matisyahu · tickets on Ticketmaster, $207.40–$394.30", [40.7561, -73.9845]],
+[7, 1020, "5 pm", "Official Brooklyn Menorah", "https://brooklynmenorah.org", "Brooklyn Borough Hall, 209 Joralemon St", "Brooklyn", "lighting", "Free", "30-foot menorah", [40.6928, -73.9903]],
+[7, 1021, "5 pm", "World Trade Center Menorah ceremony", "https://www.explorewtc.com/content/wtc/en/local/things-to-do/events/menorah-lighting.html", "Inside the Oculus, 50 Church St", "Manhattan", "lighting", "Free", "Port Authority Shomrim Society · indoors", [40.7118, -74.0118]],
+[7, 1080, "6 pm", "Brooklyn's Largest Menorah", "https://www.prospectpark.org/event/grand-army-plaza-menorah-lighting-3/2026-12-09/", "Grand Army Plaza, Flatbush Ave", "Brooklyn", "lighting", "Free", "Live music, hot latkes, gifts for kids", [40.674, -73.9701]],
+[7, 1080, "6 pm", "Cedarhurst Menorah Lighting: Glow Night", "https://www.cedarhurst.gov/cedarhurst-winter-festivities/", "Andrew J. Parise Park, 257 Cedarhurst Ave, Cedarhurst", "Long Island", "lighting", "Free", "Five Towns · Chabad Five Towns · Glow Night with Rabbi Moshe Weinberger", [40.6236, -73.729]],
+[7, 1081, "6 pm", "The Great Gelt Drop", "https://thebostonreport.com/2026/11/23/hanukkah-2026-new-york-city-menorah-lightings-events", "Kings Hwy & E 13th St, Midwood", "Brooklyn", "lighting", "Free", "Gelt dropped from an FDNY truck", [40.608, -73.96]],
+[7, 1110, "6:30 pm", "14Y's Chanukah in Union Square", "https://www.newyorkfamily.com/hanukkah-events-for-families-in-nyc/", "Union Square North Plaza, 17th St", "Manhattan", "lighting", "Free", "", [40.7358, -73.9905]],
+[7, 1170, "7:30 pm", "Elon Gold's Hanukkah Tour 2026", "https://www.ticketmaster.com/elon-golds-hanukkah-tour-2026-new-york-new-york-12-10-2026/event/3B00645CCD565552", "Beacon Theatre, 2124 Broadway", "Manhattan", "comedy", "Ticketmaster", "Stand-up comedy · second Beacon night · tickets on Ticketmaster", [40.7805, -73.9812]],
+[7, 1230, "8:30 pm", "Chanukah Mesiba with Rav Moshe Weinberger", "https://www.aishkodesh.org/", "Aish Kodesh, 894 Woodmere Pl, Woodmere (flyer gives no venue; shul address)", "Long Island", "concert", "Not listed", "Five Towns · Aish Kodesh invites the community · music by Mendy Weinreb & Noah Solomon · sponsorships: sponsor@aishkodesh.org", [40.634, -73.715], 1],
+[8, 840, "2 pm", "Official Brooklyn Menorah", "https://brooklynmenorah.org", "Brooklyn Borough Hall, 209 Joralemon St", "Brooklyn", "lighting", "Free", "30-foot menorah", [40.6928, -73.9903]],
+[8, 930, "3:30 pm", "Brooklyn's Largest Menorah", "https://www.prospectpark.org/event/grand-army-plaza-menorah-lighting-3/2026-12-09/", "Grand Army Plaza, Flatbush Ave", "Brooklyn", "lighting", "Free", "Live music, hot latkes, gifts for kids", [40.674, -73.9701]],
+[8, 930, "3:30 pm", "Cedarhurst Menorah Lighting: Night 8", "https://www.cedarhurst.gov/cedarhurst-winter-festivities/", "Andrew J. Parise Park, 257 Cedarhurst Ave, Cedarhurst", "Long Island", "lighting", "Free", "Five Towns · Chabad Five Towns · with Congressman Ari Brown (early, before Shabbat)", [40.6236, -73.729]],
+[9, 1200, "Sat 8 pm", "Matisyahu: Festival of Lights", "https://www.ticketmaster.com/matisyahu-festival-of-lights-brooklyn-new-york-12-12-2026/event/00006523D602DF12", "Brooklyn Bowl, 61 Wythe Ave", "Brooklyn", "concert", "$52.04", "Sat Dec 12 · with Matt Jalbert Band · doors 6 pm · all ages · general admission, price incl. fees (before tax) on Ticketmaster", [40.7219, -73.9574]],
+[9, 1260, "Sat 9 pm", "Ishay Ribo featuring Zusha", "https://www.boletosexpress.com/ishay-ribo/90979/", "United Palace, 4140 Broadway, Washington Heights", "Manhattan", "concert", "$102–$416", "Sat Dec 12 · special guest Ekev · family seating · doors 7:30 · prices incl. fees", [40.8465, -73.9379]],
+[9, 2400, "Sun 7:30 pm", "Ishay Ribo featuring Zusha", "https://www.boletosexpress.com/ishay-ribo/90982/", "United Palace, 4140 Broadway, Washington Heights", "Manhattan", "concert", "$102–$416", "Sun Dec 13 · special guest Ekev · separate seating · doors 6 · students $75", [40.8465, -73.9379]],
+[9, 2430, "Sun 8 pm", "Matisyahu: Festival of Lights", "https://www.ticketmaster.com/matisyahu-festival-of-lights-brooklyn-new-york-12-13-2026/event/00006523D5F8DEF6", "Brooklyn Bowl, 61 Wythe Ave", "Brooklyn", "concert", "$52.04", "Sun Dec 13 · with Brothers of Redemption · doors 6 pm · all ages · general admission, price incl. fees (before tax) on Ticketmaster", [40.7219, -73.9574]]
+];
+const NIGHTLY={"wlm": ["World's Largest Menorah", "https://www.centralpark.com/events/lighting-of-the-worlds-largest-menorah/"], "bp": ["Bryant Park", "https://roamrecs.com/guide/best-menorah-lightings-nyc"], "riv": ["Bell Monument", "https://www.chabadbronx.org/templates/articlecco_cdo/aid/7148104/jewish/Giant-Menorah-Lighting.htm"], "wtc": ["WTC Oculus menorah (on display Dec 4–14)", "https://www.explorewtc.com/content/wtc/en/local/things-to-do/events/menorah-lighting.html"]};
+const ALSO={"1": ["wlm", "bp", "wtc"], "2": ["riv", "wtc"], "3": ["wlm", "bp", "wtc"], "4": ["wlm", "bp", "riv", "wtc"], "5": ["wlm", "bp", "riv", "wtc"], "6": ["wlm", "bp", "riv", "wtc"], "7": ["wlm", "bp", "riv"], "8": ["wlm", "bp", "riv", "wtc"]};
+const TYPES=[['all','Everything'],['free','Free only'],['lighting','Lightings'],['concert','Concerts & shows'],['party','Parties']];
+const BOROS=['All boroughs','Manhattan','Brooklyn','Queens','Bronx','Staten Island','Long Island'];
+const LAB={lighting:'Lighting',concert:'Concert',comedy:'Comedy show',party:'Party',family:'Family',both:'Lighting + concert'};
+let night=1,type='all',boro='All boroughs',q='';
+const norm=t=>String(t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’'`]/g,'').replace(/[^a-z0-9$.+]+/g,' ');
+const terms=()=>norm(q).split(' ').filter(Boolean);
+const hit=txt=>{const h=' '+norm(txt)+' ';return terms().every(t=>/^\d+$/.test(t)?h.includes(' '+t+' '):h.includes(t))};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+try{const h=location.hash.match(/^#night-(\d)$/);if(h)night=+h[1];else if(location.hash==='#all')night=-1;}catch(e){}
+
+const svg=$('men');
+function drawMenorah(){
+  const lit=night<0?8:(night>=1&&night<=8?night:(night===9?8:0));
+  const xs=[60,120,180,240,360,420,480,540];
+  let s='<defs><radialGradient id="glow"><stop offset="0" stop-color="#ffcf5c" stop-opacity=".55"/><stop offset="1" stop-color="#ffcf5c" stop-opacity="0"/></radialGradient><linearGradient id="gold" x1="0" x2="1"><stop offset="0" stop-color="#e9b949"/><stop offset=".5" stop-color="#fbe08a"/><stop offset="1" stop-color="#c8922a"/></linearGradient></defs>';
+  for(const d of [60,120,180,240]){s+=`<path d="M${300-d} 150 C${300-d} ${150+d*.7},${300+d} ${150+d*.7},${300+d} 150" fill="none" stroke="url(#gold)" stroke-width="9" stroke-linecap="round"/>`}
+  s+='<rect x="294" y="120" width="12" height="150" rx="5" fill="url(#gold)"/><path d="M240 290 Q300 262 360 290 Z" fill="url(#gold)"/><ellipse cx="300" cy="292" rx="70" ry="6" fill="#000" opacity=".25"/>';
+  const cand=(x,top,on,label,nk)=>{
+    let g=`<g class="cdl" data-n="${nk}" tabindex="0" role="button" aria-label="${label}">`;
+    g+=`<rect x="${x-20}" y="${top-60}" width="40" height="${top>140?70:66}" fill="transparent"/>`;
+    g+=`<rect x="${x-14}" y="${top-4}" width="28" height="8" rx="3" fill="url(#gold)"/>`;
+    g+=`<rect x="${x-8}" y="${top-44}" width="16" height="40" rx="3" fill="${on?'#f4f6ff':'#5d6fb3'}" stroke="${on?'none':'#7f90cf'}"/>`;
+    if(on)g+=`<circle cx="${x}" cy="${top-58}" r="26" fill="url(#glow)"/><path class="fl" d="M${x} ${top-72} C${x+9} ${top-60},${x+7} ${top-46},${x} ${top-45} C${x-7} ${top-46},${x-9} ${top-60},${x} ${top-72} Z" fill="#ffb22e"/><path d="M${x} ${top-62} C${x+4} ${top-55},${x+3} ${top-48},${x} ${top-48} C${x-3} ${top-48},${x-4} ${top-55},${x} ${top-62} Z" fill="#fff3c4"/>`;
+    return g+'</g>';
+  };
+  xs.forEach((x,i)=>{const nk=8-i;s+=cand(x,150,nk<=lit,'Night '+nk,nk)});
+  s+=cand(300,118,lit>0,'Show all nights',-1);
+  svg.innerHTML=s;
+}
+svg.addEventListener('click',e=>{const g=e.target.closest('.cdl');if(g)go(+g.dataset.n)});
+svg.addEventListener('keydown',e=>{const g=e.target.closest('.cdl');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();go(+g.dataset.n)}});
+
+function nightBtns(){
+  const all=[...NIGHTS.slice(0,9),NIGHTS[9],{k:-1,b:'All nights',s:'Dec 3–13'}];
+  $('nights').innerHTML=all.map(n=>`<button class="nb" type="button" data-n="${n.k}" aria-pressed="${n.k===night}">${esc(n.b)}<small>${esc(n.s)}</small></button>`).join('');
+}
+$('nights').addEventListener('click',e=>{const b=e.target.closest('.nb');if(b)go(+b.dataset.n)});
+function chips(){
+  $('ftype').innerHTML=TYPES.map(([k,l])=>`<button class="chip" type="button" data-t="${k}" aria-pressed="${k===type}">${l}</button>`).join('');
+  $('fboro').innerHTML=BOROS.map(b=>`<button class="chip" type="button" data-b="${esc(b)}" aria-pressed="${b===boro}">${esc(b)}</button>`).join('');
+}
+$('ftype').addEventListener('click',e=>{const b=e.target.closest('.chip');if(b){type=b.dataset.t;chips();list()}});
+$('q').addEventListener('input',e=>{q=e.target.value;list()});
+$('q').addEventListener('keydown',e=>{if(e.key==='Escape'){e.target.value='';q='';list()}else if(e.key==='Enter')e.target.blur()});
+$('fboro').addEventListener('click',e=>{const b=e.target.closest('.chip');if(b){boro=b.dataset.b;chips();list()}});
+
+const pass=r=>(type==='all'||(type==='free'?r[8]==='Free':(type==='lighting'?(r[7]==='lighting'||r[7]==='family'||r[7]==='both'):(r[7]===type||(type==='concert'&&(r[7]==='both'||r[7]==='comedy'))))))&&(boro==='All boroughs'||r[6]===boro)&&(!q||hit([r[2],r[3],r[5],r[6],LAB[r[7]],r[8],r[9],NIGHTS[r[0]].b,NIGHTS[r[0]].s,NIGHTS[r[0]].t].join(' ')));
+const rowHtml=r=>`<li class="row"><span class="t">${esc(r[2])}</span><div><a class="nm" href="${esc(r[4])}">${esc(r[3])}</a><div class="wh"><span class="tg ${r[7]}">${LAB[r[7]]}</span>${esc(r[5])}${r[6]?' · '+esc(r[6]):''}</div>${r[9]?`<div class="nt">${esc(r[9])}</div>`:''}</div><span class="pr${r[8]==='Free'?' free':''}">${esc(r[8])}</span></li>`;
+const alsoFor=k=>{const a=ALSO[String(k)]||[];return q?a.filter(x=>hit(NIGHTLY[x][0]+' '+(x==='riv'?'Bronx':'Manhattan')+' lighting menorah '+NIGHTS[k].b+' '+NIGHTS[k].s)):a};
+function block(k,withHead){
+  const rows=E.filter(r=>r[0]===k&&pass(r)).sort((a,b)=>a[1]-b[1]);
+  let h=withHead?`<h3 class="nh">${esc(NIGHTS[k].t)}</h3>`:'';
+  h+=rows.length?`<ul class="list">${rows.map(rowHtml).join('')}</ul>`:'<p class="empty">Nothing matches these filters this night.</p>';
+  const a=alsoFor(k);
+  if(q&&!rows.length&&!a.length)return ['',0];
+  if(q&&!rows.length)h=withHead?`<h3 class="nh">${esc(NIGHTS[k].t)}</h3>`:'';
+  if(a&&a.length&&(type==='all'||type==='free'||type==='lighting')&&(boro==='All boroughs'||boro==='Manhattan'||boro==='Bronx'))h+=`<p class="also">Also lit tonight, times not yet posted: ${a.map(x=>`<a href="${esc(NIGHTLY[x][1])}">${esc(NIGHTLY[x][0])}</a>`).join(', ')}.</p>`;
+  return [h,rows.length];
+}
+function list(){
+  let html='',n=0;
+  if(q){for(const k of NIGHTS.map(x=>x.k)){const [h,c]=block(k,true);html+=h;n+=c}$('ttl').textContent='Search: “'+q.trim()+'”';if(!html)html='<p class="empty">No events match that search. Try a performer, venue, neighborhood or night (for example “Zusha”, “Brooklyn” or “Night 3”).</p>';}
+  else if(night<0){for(const k of NIGHTS.map(x=>x.k)){const [h,c]=block(k,true);html+=h;n+=c}$('ttl').textContent='Every night, Dec 3–13';}
+  else{const [h,c]=block(night,false);html=h;n=c;$('ttl').textContent=NIGHTS[night].t;}
+  $('cnt').textContent=n+(n===1?' event':' events');
+  $('out').innerHTML=html;
+  sel=null;if(typeof drawMap==='function'&&!document.getElementById('mapbox').hidden)drawMap(true);
+}
+function go(k){
+  night=k;if(q){q='';$('q').value=''}
+  try{history.replaceState(null,'',k<0?'#all':'#night-'+k)}catch(e){}
+  nightBtns();drawMenorah();list();
+}
+window.addEventListener('hashchange',()=>{const h=location.hash.match(/^#night-(\d)$/);if(h&&+h[1]!==night){night=+h[1];nightBtns();drawMenorah();list()}else if(location.hash==='#all'&&night!==-1){night=-1;nightBtns();drawMenorah();list()}});
+$('copy').addEventListener('click',async()=>{const b=$('copy');try{await navigator.clipboard.writeText(location.href);b.textContent='Link copied'}catch(e){b.textContent='Use Share to copy the link'}setTimeout(()=>{b.textContent='Copy link to this night'},2200)});
+const TISH=[
+['Bobov','Boro Park','48th St & 15th Ave','One of the largest hadlakos: Maoz Tzur niggunim, divrei Torah, tish on select nights.','After Maariv, often 8–9:30 pm weeknights; later Motzei Shabbos'],
+['Bobov-45','Boro Park','1363 49th St','Nightly hadlakah and l’chaim; major tish Motzei Shabbos (Dec 5) and Zos Chanukah.',''],
+['Munkatch','Boro Park','1377 47th St','Intense niggunim, Hungarian customs, tish with latkes.','Often 9–10:30 pm'],
+['Belz','Boro Park','43rd St & 15th Ave','Large communal hadlakah with Belzer melodies; check which nights have a full tish.',''],
+['Stolin-Karlin','Boro Park','16th Ave & 46th St','High-energy singing and dancing after the lighting.',''],
+['Satmar, Rav Zalman Leib Teitelbaum','Williamsburg','152 Rodney St','Very large crowds and bleachers, especially Motzei Shabbos and midweek.',''],
+['Satmar, Rav Aharon Teitelbaum','Williamsburg','530 Bedford Ave (Hooper St)','Only on nights the Rebbe is in Williamsburg rather than Kiryas Joel.','Confirm which nights'],
+['Pupa','Williamsburg','510 Bedford Ave','Warm, accessible; Hungarian niggunim and divrei Torah.',''],
+['Vien','Williamsburg','182 Wilson St','Nightly hadlakah and singing; larger tish Motzei Shabbos.','']];
+$('tishcards').innerHTML=TISH.map(t=>`<div class="card" style="background:var(--bg);border:1px solid var(--line)"><h3><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(t[0].split(',')[0]+' '+t[2]+' Brooklyn')}">${esc(t[0])}</a></h3><p><b>${esc(t[1])} · ${esc(t[2])}</b></p><p style="margin-top:4px">${esc(t[3])}</p><p style="margin-top:4px"><b>${esc(t[4]||'Time not posted')}</b></p></div>`).join('');
+
+// ---- Map: simplified shorelines; pins placed by real coordinates ----
+const WPX=256*4096,TX=1203*256,TY=1536*256;
+const P=(la,lo)=>{const f=la*Math.PI/180;return [(lo+180)/360*WPX-TX,(1-Math.log(Math.tan(f)+1/Math.cos(f))/Math.PI)/2*WPX-TY]};
+const MW=2560,MH=2048;
+const NCOORD={wlm:[40.7647,-73.9731],bp:[40.7535,-73.9830],riv:[40.8892,-73.9084],wtc:[40.7118,-74.0118]};
+const COL={lighting:'#1d3fb0',family:'#1d3fb0',concert:'#e8890c',both:'#e8890c',party:'#9b2c8f'};
+const map=$('map');let vb=null,sel=null;
+const LAND=`<image class="base" href="basemap.jpg" x="0" y="0" width="${MW}" height="${MH}" preserveAspectRatio="none"/>`;
+function unmapped(){
+  const ks=(night<0||q)?NIGHTS.map(n=>n.k):[night];
+  const u=E.filter(r=>ks.includes(r[0])&&!r[10]&&pass(r));
+  return u.length?`<p class="hint" style="margin-top:8px">Not on the map because the organizer hasn't made the location public: ${u.map(r=>`<a href="${esc(r[4])}">${esc(r[3])}</a> (${esc(NIGHTS[r[0]].s)})`).join(', ')}.</p>`:'';
+}
+function visibleGroups(){
+  const ks=(night<0||q)?NIGHTS.map(n=>n.k):[night];
+  const g=new Map();
+  for(const r of E){ if(!ks.includes(r[0])||!r[10]||!pass(r))continue;
+    const key=r[10].join(',');if(!g.has(key))g.set(key,{c:r[10],rows:[],nl:[]});g.get(key).rows.push(r);}
+  if(type==='all'||type==='free'||type==='lighting'){
+    for(const k of ks){const a=alsoFor(k);if(!a.length)continue;for(const x of a){const c=NCOORD[x];const bo=x==='riv'?'Bronx':'Manhattan';if(boro!=='All boroughs'&&boro!==bo)continue;const key=c.join(',');if(!g.has(key))g.set(key,{c,rows:[],nl:[]});g.get(key).nl.push([k,x]);}}
+  }
+  return [...g.values()];
+}
+function fitView(groups){
+  if(!groups.length){vb={x:0,y:0,w:MW,h:MH};return}
+  const pts=groups.map(G=>P(G.c[0],G.c[1]));
+  let x0=Math.min(...pts.map(p=>p[0])),x1=Math.max(...pts.map(p=>p[0])),y0=Math.min(...pts.map(p=>p[1])),y1=Math.max(...pts.map(p=>p[1]));
+  const b=map.getBoundingClientRect(),ar=(b.width||1000)/(b.height||600);
+  let w=Math.max(x1-x0,215)*1.3+125,h=Math.max(y1-y0,215)*1.3+125;
+  if(w/h<ar)w=h*ar;else h=w/ar;
+  const pad=Math.min(.3,64/(b.width||1000)),W=w/(1-pad);
+  vb={x:(x0+x1)/2-w/2-(W-w),y:(y0+y1)/2-h/2,w:W,h:h*W/w};vb.y-=(vb.h-h)/2;
+}
+function clampVB(){const b=map.getBoundingClientRect(),ar=(b.width||1)/(b.height||1);const ew=Math.max(vb.w,vb.h*ar),eh=Math.max(vb.h,vb.w/ar);const cx=vb.x+vb.w/2,cy=vb.y+vb.h/2;const nx=ew<=MW?Math.min(Math.max(cx-ew/2,0),MW-ew)+ew/2:MW/2,ny=eh<=MH?Math.min(Math.max(cy-eh/2,0),MH-eh)+eh/2:MH/2;vb.x+=nx-cx;vb.y+=ny-cy}
+function drawMap(fit){
+  if(fit||!vb)fitView(visibleGroups());clampVB();
+  map.setAttribute('viewBox',`${vb.x} ${vb.y} ${vb.w} ${vb.h}`);
+  const bb=map.getBoundingClientRect(),s=Math.max(vb.w/(bb.width||800),vb.h/(bb.height||500)),groups=visibleGroups();
+  const pins=groups.map((G,i)=>{const [x,y]=P(G.c[0],G.c[1]);const t=G.rows.map(r=>r[7]);
+    const col=t.some(v=>v==='concert'||v==='both'||v==='comedy')?COL.concert:t.includes('party')?COL.party:COL.lighting;
+    const n=G.rows.length,r=(n>1?11:8)*s,ring=!n;const ap=n&&G.rows.every(r=>r[11]);
+    const name=n?G.rows[0][3]:NIGHTLY[G.nl[0][1]][0];
+    return `<g class="pin" tabindex="0" role="button" data-i="${i}" aria-label="${esc(name)}"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(r*1.7).toFixed(2)}" fill="transparent"/><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(2)}" fill="${ring?'#fff':col}" stroke="${ring?COL.lighting:'#fff'}" stroke-width="${ring?3:2}"${ap?' stroke-dasharray="3 2" fill-opacity=".7"':''} vector-effect="non-scaling-stroke"/>${n>1?`<text x="${x.toFixed(1)}" y="${(y+r*0.4).toFixed(1)}" text-anchor="middle" font-size="${(r*1.1).toFixed(2)}" font-weight="700" font-family="Rubik,sans-serif" fill="#fff" pointer-events="none">${n}</text>`:''}</g>`}).join('');
+  map.innerHTML=LAND+pins;map._groups=groups;
+  if(!groups.length)$('mapinfo').innerHTML='<p class="hint">No mapped events match this night and these filters.</p>'+unmapped();
+  else if(!sel)$('mapinfo').innerHTML=`<p class="hint">${groups.length} place${groups.length>1?'s':''} on the map for ${q?'this search':night<0?'all nights':esc(NIGHTS[night].b+' ('+NIGHTS[night].s+')')}. Tap a pin to see what's there. Drag to move; pinch, scroll or use + and &minus; to zoom.</p>${unmapped()}`;
+}
+function showGroup(G){
+  const ev=G.rows.slice().sort((a,b)=>a[0]-b[0]||a[1]-b[1]).map(r=>`<div class="ev"><a class="nm" href="${esc(r[4])}">${esc(r[3])}</a><div class="wh">${esc(NIGHTS[r[0]].s)} · ${esc(r[2])} · ${esc(r[8])}</div>${r[9]?`<div class="nt">${esc(r[9])}</div>`:''}</div>`).join('');
+  const nl=G.nl.map(([k,x])=>`<div class="ev"><a class="nm" href="${esc(NIGHTLY[x][1])}">${esc(NIGHTLY[x][0])}</a><div class="wh">${esc(NIGHTS[k].s)} · lit tonight, time not yet posted</div></div>`).join('');
+  const place=G.rows.length?G.rows[0][5]:NIGHTLY[G.nl[0][1]][0];
+  const approx=G.rows.some(r=>r[11]);
+  $('mapinfo').innerHTML=`<h3>${esc(place)}</h3><p style="margin:0 0 6px">${approx?'<span class="wh">Approximate area; the exact address goes to guests.</span>':`<a href="https://www.google.com/maps/search/?api=1&query=${G.c[0]},${G.c[1]}">Directions</a>`}</p>${ev}${nl}`;
+}
+let dragMoved=false;
+function pickPin(e){if(dragMoved)return;const g=e.target.closest('.pin');if(!g)return;sel=map._groups[+g.dataset.i];showGroup(sel);}
+map.addEventListener('click',pickPin);
+map.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pickPin(e)}});
+function zoomBy(f,cx,cy){if(!vb)vb={x:0,y:0,w:MW,h:MH};const nw=Math.min(MW,Math.max(MW/10,vb.w*f));const k=nw/vb.w;if(cx===undefined){cx=vb.x+vb.w/2;cy=vb.y+vb.h/2}vb={x:cx-(cx-vb.x)*k,y:cy-(cy-vb.y)*k,w:nw,h:vb.h*k};drawMap();if(sel)showGroup(sel);}
+$('zin').addEventListener('click',()=>zoomBy(.6));$('zout').addEventListener('click',()=>zoomBy(1/.6));$('zreset').addEventListener('click',()=>{vb={x:0,y:0,w:MW,h:MH};sel=null;drawMap()});
+const toMap=(cx,cy)=>{const b=map.getBoundingClientRect();const s=Math.max(vb.w/b.width,vb.h/b.height);const ox=(b.width*s-vb.w)/2,oy=(b.height*s-vb.h)/2;return [vb.x+(cx-b.left)*s-ox,vb.y+(cy-b.top)*s-oy,s]};
+map.addEventListener('wheel',e=>{e.preventDefault();const [x,y]=toMap(e.clientX,e.clientY);zoomBy(e.deltaY<0?.8:1.25,x,y)},{passive:false});
+const ptrs=new Map();let drag=null,pinch=null;
+map.addEventListener('pointerdown',e=>{ptrs.set(e.pointerId,[e.clientX,e.clientY]);dragMoved=false;if(ptrs.size===1)drag={x:e.clientX,y:e.clientY,vx:vb.x,vy:vb.y};else if(ptrs.size===2){const [a,b]=[...ptrs.values()];pinch={d:Math.hypot(a[0]-b[0],a[1]-b[1])||1,w:vb.w};drag=null}});
+map.addEventListener('pointermove',e=>{if(!ptrs.has(e.pointerId))return;ptrs.set(e.pointerId,[e.clientX,e.clientY]);
+  if(pinch&&ptrs.size===2){const [a,b]=[...ptrs.values()];const d=Math.hypot(a[0]-b[0],a[1]-b[1])||1;const [x,y]=toMap((a[0]+b[0])/2,(a[1]+b[1])/2);zoomBy((pinch.w*pinch.d/d)/vb.w,x,y);dragMoved=true;}
+  else if(drag){const s=toMap(0,0)[2];const dx=(e.clientX-drag.x)*s,dy=(e.clientY-drag.y)*s;if(!dragMoved&&Math.hypot(e.clientX-drag.x,e.clientY-drag.y)>5){dragMoved=true;try{map.setPointerCapture(e.pointerId)}catch(_){}}if(dragMoved){vb.x=drag.vx-dx;vb.y=drag.vy-dy;clampVB();map.setAttribute('viewBox',`${vb.x} ${vb.y} ${vb.w} ${vb.h}`)}}});
+const endPtr=e=>{ptrs.delete(e.pointerId);if(ptrs.size<2)pinch=null;if(!ptrs.size)drag=null};
+map.addEventListener('pointerup',endPtr);map.addEventListener('pointercancel',endPtr);
+
+const mt=$('maptoggle');
+function setMap(open){$('mapbox').hidden=!open;mt.setAttribute('aria-expanded',String(open));$('maplabel').textContent=open?'Hide map':'Show map';if(open){sel=null;drawMap(true)}try{localStorage.setItem('chanukahMap',open?'1':'0')}catch(_){}}
+mt.addEventListener('click',()=>setMap($('mapbox').hidden));
+try{if(localStorage.getItem('chanukahMap')==='1')setTimeout(()=>setMap(true),0)}catch(_){}
+nightBtns();chips();drawMenorah();list();
+
+// Ma'oz Tzur, the traditional Ashkenazi melody (public domain), played with Web Audio after a tap
+const BPM=104,SPB=60/BPM;
+const A=[[65,1],[60,1],[65,1],[70,1],[69,1],[67,1],[65,2],[72,1],[74,1],[67,1],[70,1],[69,1],[67,1],[65,2]];
+const B=[[72,1],[72,1],[74,1],[76,1],[77,2],[72,2],[77,1],[76,1],[74,1],[72,1],[72,.5],[70,.5],[69,.5],[70,.5],[67,2],[69,1.5],[70,.5],[72,2],[67,1.5],[69,.5],[70,2],[69,1],[67,1],[65,1],[70,1]];
+const MEL=[...A,...A,...B,[69,1],[67,1],[65,2],...B,[69,2],[67,1.5],[65,.5],[65,4]];
+const CH={F:[41,[57,60,65]],C:[36,[55,60,64]],Bb:[46,[58,62,65]],Gm:[43,[55,58,62]]};
+const HA=['F','Bb','C','F','Bb','Gm','C','F'],HB=['C','C','F','F','F','C','C','C','F','F','C','C','F','Bb'];
+const HALF=[...HA,...HA,...HB,'C','F',...HB,'F','C','F','F'];
+const EV=[];let b=0;for(const [m,d] of MEL){EV.push({t:b,m,d,k:'m'});b+=d}
+const LOOP=b+2;
+HALF.forEach((c,i)=>{const t=i*2;EV.push({t,m:CH[c][0],d:.9,k:'b'});CH[c][1].forEach(m=>EV.push({t:t+1,m,d:.5,k:'c'}))});
+EV.sort((x,y)=>x.t-y.t);
+let ac=null,master=null,timer=null,loopStart=0,idx=0,loopN=0,playing=false;
+const hz=m=>440*2**((m-69)/12);
+function note(e,when){
+  const o=ac.createOscillator(),g=ac.createGain(),dur=e.d*SPB;
+  o.type=e.k==='m'?'triangle':(e.k==='b'?'sine':'sine');o.frequency.value=hz(e.m);
+  const peak=e.k==='m'?.32:(e.k==='b'?.28:.07);
+  g.gain.setValueAtTime(0,when);g.gain.linearRampToValueAtTime(peak,when+.015);
+  g.gain.exponentialRampToValueAtTime(.001,when+Math.max(.12,dur*.95));
+  o.connect(g);g.connect(master);o.start(when);o.stop(when+dur+.05);
+  if(e.k==='m'){const o2=ac.createOscillator(),g2=ac.createGain();o2.type='sine';o2.frequency.value=hz(e.m)*2;g2.gain.setValueAtTime(0,when);g2.gain.linearRampToValueAtTime(.06,when+.01);g2.gain.exponentialRampToValueAtTime(.001,when+.3);o2.connect(g2);g2.connect(master);o2.start(when);o2.stop(when+.35)}
+}
+function tick(){
+  const ahead=ac.currentTime+.25;
+  while(true){
+    const e=EV[idx],when=loopStart+(loopN*LOOP+e.t)*SPB;
+    if(when>ahead)break;
+    if(when>=ac.currentTime-.02)note(e,when);
+    idx++;if(idx>=EV.length){idx=0;loopN++}
+  }
+}
+function setBtn(){$('music').setAttribute('aria-pressed',String(playing));$('ml').textContent=playing?'Pause music':'Play Ma’oz Tzur';$('mi').setAttribute('d',playing?'M3 2h3v10H3zM8 2h3v10H8z':'M3 1.5v11l9-5.5z')}
+$('music').addEventListener('click',async()=>{
+  try{
+    if(!ac){const C=window.AudioContext||window.webkitAudioContext;ac=new C();master=ac.createGain();master.gain.value=.5;master.connect(ac.destination)}
+    if(!playing){await ac.resume();loopStart=ac.currentTime+.1;idx=0;loopN=0;timer=setInterval(tick,50);playing=true}
+    else{clearInterval(timer);timer=null;master.gain.setTargetAtTime(0,ac.currentTime,.05);setTimeout(()=>{if(!playing&&ac)ac.suspend()},200);playing=false}
+    if(playing)master.gain.setTargetAtTime(.5,ac.currentTime,.05);
+  }catch(e){$('ml').textContent='Music unavailable here';playing=false}
+  setBtn();
+});
+}
+</script>
+</body>
+</html>
